@@ -1,0 +1,16 @@
+#ignorar carpeta de data
+
+data/
+
+
+
+# Ignorar archivos de datasets grandes
+*.csv
+*.json
+
+# Ignorar archivos de media
+*.mp4
+*.zip
+
+# Ignorar logs
+*.log
